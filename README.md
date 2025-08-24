@@ -10,9 +10,9 @@
 
 - 👋 Hi, I'm **Milan Mandal**
 
-- 🌱 I’m currently learning **Tailwind, React**
+- 🌱 I’m currently learning **Backend**
 
-- 👀 I'm interested in **Javascript and web Development**
+- 👀 I'm interested in **Javascript and MERN Stack**
 
 - 👨‍💻 All of my projects are available at [student-MilanMandal](student-MilanMandal)
 
